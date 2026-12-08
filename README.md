@@ -4,10 +4,7 @@ I’ve been working professionally on the internet building things for over 20 y
 
 More recently I've been helping companies migrate to and from the cloud with tools like Kamal and Terraform.
 
-I'm also working on building a deployment dashboard for Kamal called [Shipyrd](https://github.com/Shipyrd/shipyrd). 
-
-I currently have a small amount of time available for contract work, send me an [email](nick@fromthekeyboard.com) if you'd like to chat.
-
+I'm also working on building a deployment dashboard for teams called [Shipyrd](https://github.com/Shipyrd/shipyrd). 
 
 ## Links
 * Email: [nick@fromthekeyboard.com](mailto:nick@fromthekeyboard.com)
